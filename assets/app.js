@@ -1,4 +1,5 @@
-import './stimulus_bootstrap.js';
+const imagesContext = require.context('./images', true, /\.(png|jpg|jpeg|gif|ico|svg|webp)$/);
+imagesContext.keys().forEach(imagesContext);import './stimulus_bootstrap.js';
 /*
  * Welcome to your app's main JavaScript file!
  *
