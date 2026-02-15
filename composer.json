@@ -83,6 +83,14 @@
         ],
         "post-update-cmd": [
             "@auto-scripts"
+        ],
+        "start": [
+            "Composer\\Config::disableProcessTimeout",
+            "symfony serve"
+        ],
+        "watch:css": [
+            "Composer\\Config::disableProcessTimeout",
+            "npm run watch"
         ]
     },
     "conflict": {
