@@ -1,3 +1,7 @@
+###> Code editor folders ###
+.idea/
+.vscode/
+###< Code editor folders ###
 
 ###> symfony/framework-bundle ###
 /.env.local
