@@ -1,0 +1,29 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}The Golden Clover{% endblock %}
+
+{% block body %}
+    <main class="w-full h-full flex flex-col text-white m-2">
+        <section class="text-center flex flex-col justify-center my-[21vw]">
+            <p class="text-7xl font-bold title">Winning has never been so easy.</p>
+            <p class="text-5xl font-semibold subtitle">And it's 100% free.</p>
+        </section>
+        <section class="mx-10">
+            <div class="bg-slate-700 border-slate-700 border rounded-lg w-[700px]">
+                <img src="{{ asset("build/images/casino.jpg") }}" class="p-2" alt="casino-blackjack">
+            </div>
+        </section>
+        <section class="mx-10 flex flex-col items-end">
+            <div class="bg-slate-700 border-slate-700 border rounded-lg w-[700px]">
+                <img src="{{ asset("build/images/casino-roulette.jpg") }}" class="p-2" alt="casino-roulette">
+            </div>
+            <div class="text-3xl text-right p-5">
+                <cite>"Money aside, these games are fun to play."</cite>
+                <p> - Hikari / Ylan</p>
+            </div>
+        </section>
+        <section class="text-left flex flex-col">
+            <p class="text-4xl">The Golden Clover is an online casino created around a unique concept: it's free to play.</p>
+        </section>
+    </main>
+{% endblock %}
